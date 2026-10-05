@@ -1,0 +1,17 @@
+{
+  "title": "Crane Spotting",
+  "description": "This is a game you can play in the real world by signing up and taking picture of cranes. The crane is then scored by a vision model and added to your total crane points. Compete to see if you can make the Hall of Crane!",
+  "type": "coding",
+  "tags": [
+    "website",
+    "game",
+    "coding"
+  ],
+  "youtube": "",
+  "git": "https://cranespotting.colerjstevenson.workers.dev/",
+  "thumbnail": "thumb.png",
+  "poster": null,
+  "media": [],
+  "preview_webp": null,
+  "featured": true
+}

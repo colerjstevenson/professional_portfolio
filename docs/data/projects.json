@@ -75,6 +75,30 @@
       }
     },
     {
+      "slug": "crane-spotting",
+      "type": "coding",
+      "title": "Crane Spotting",
+      "description": "This is a game you can play in the real world by signing up and taking picture of cranes. The crane is then scored by a vision model and added to your total crane points. Compete to see if you can make the Hall of Crane!",
+      "tags": [
+        "website",
+        "game",
+        "coding"
+      ],
+      "featured": true,
+      "links": {
+        "youtube": "",
+        "youtubeEmbed": "",
+        "git": "https://cranespotting.colerjstevenson.workers.dev/"
+      },
+      "assets": {
+        "base": "project-assets/crane-spotting",
+        "thumbnail": "project-assets/crane-spotting/assets/thumb.png",
+        "poster": "",
+        "preview": "",
+        "media": []
+      }
+    },
+    {
       "slug": "curling-champs",
       "type": "coding",
       "title": "Curling Champs",
